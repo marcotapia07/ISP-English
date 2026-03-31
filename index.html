@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fibra Óptica ISP</title>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container nav">
+
+    <!-- LOGO -->
+    <a href="#" class="logo">FIBRA+</a>
+
+    <!-- MENU -->
+
+    <div class="menu-toggle">
+    <i class="fas fa-bars"></i>
+    </div>
+
+    <nav class="menu">
+      <a href="#planes" class="nav-link">Planes</a>
+      <a href="#nosotros" class="nav-link">Nosotros</a>
+      <a href="#contact" class="nav-link">Contacto</a>
+      <span class="nav-indicator"></span>
+    </nav>
+
+     <!-- REDES -->
+    <div class="social-icons">
+
+    <a class="whatsapp-link" target="_blank" href="#">
+    <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a class="correo-link">
+    <i class="fas fa-envelope"></i>
+    </a>
+
+    <a class="instagram-link">
+    <i class="fab fa-instagram"></i>
+    </a>
+
+    </div>
+
+    <!-- BOTON -->
+    <a class="btn-header whatsapp-link" target="_blank">
+    Contactar
+    </a>
+
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-container">
+
+<div class="hero-left">
+
+<span class="hero-badge">Fibra Óptica • Cobertura en expansión</span>
+
+<h1 class="hero-title">
+Internet de Fibra Óptica 
+<span>rápido y estable</span>
+</h1>
+
+<p class="hero-subtitle">
+Disfruta velocidad real, sin cortes y con soporte inmediato en tu zona
+</p>
+
+<div class="hero-buttons">
+
+<a class="btn-primary whatsapp-link" target="_blank">
+Contratar ahora
+</a>
+
+<a href="#planes" class="btn-secondary">
+Ver planes
+</a>
+
+</div>
+
+<div class="hero-features">
+<span>⚡ Instalación rápida</span>
+<span>📡 Fibra real</span>
+<span>🎮 Baja latencia</span>
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="speed-card">
+<p>Velocidad hasta</p>
+<h2><span class="hero-speed">750</span> Mbps</h2>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- NOSOTROS -->
+<section class="about-isp">
+
+    <div class="about-fiber"></div>
+    <div class="about-particles"></div>
+
+<div class="about-overlay"></div>
+
+<div class="about-container">
+
+<!-- TEXTO -->
+<div class="about-text">
+
+<span class="about-label">NOSOTROS</span>
+
+<h2>
+Internet diseñado para 
+<span>tu día a día</span>
+</h2>
+
+<p>
+Conectamos tu hogar con fibra óptica estable, rápida y con atención cercana.
+</p>
+
+<div class="about-features">
+
+<div class="feature">
+<i class="fa-solid fa-location-dot"></i>
+<p>Atención local personalizada</p>
+</div>
+
+<div class="feature">
+<i class="fa-solid fa-bolt"></i>
+<p>Instalación rápida</p>
+</div>
+
+<div class="feature">
+<i class="fa-solid fa-wifi"></i>
+<p>Planes flexibles</p>
+</div>
+
+</div>
+
+<a class="btn-about whatsapp-link" target="_blank">
+Hablar con asesor
+</a>
+
+</div>
+
+
+<!-- TARJETAS -->
+<div class="about-stats">
+
+<div class="stat-card">
+<h3>+5000</h3>
+<p>Clientes</p>
+</div>
+
+<div class="stat-card">
+<h3>4.9★</h3>
+<p>Valoración</p>
+</div>
+
+<div class="stat-card">
+<h3>+3</h3>
+<p>Años</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="planes" class="plans">
+  <h2 class="reveal">Planes diseñados para ti</h2>
+
+  <div class="plan-grid">
+
+    <div class="plan-card reveal">
+        <h3 class="plan-title">Hogar</h3>
+        <p class="speed">100 Mbps</p>
+        <p class="price">$19.99</p>
+
+        <button class="btn-plan" onclick="contratar('100 Mbps')">
+            <span>Contratar</span>
+        </button>
+    </div>
+
+    <div class="plan-card recomendado reveal">
+        <span class="badge">Más vendido</span>
+        <h3 class="plan-title">Gamer</h3>
+        <p class="speed">
+            <span class="mega-counter" data-target="300">0</span> Mbps
+        </p>
+        <p class="price">$29.99</p>
+
+        <button class="btn-plan destacado" type="button" onclick="contratar('300 Mbps')">
+            <span>Contratar ahora</span>
+        </button>
+    </div>
+
+    <div class="plan-card reveal">
+        <h3 class="plan-title">Premium</h3>
+        <p class="speed">500 Mbps</p>
+        <p class="price">$39.99</p>
+
+        <button class="btn-plan" onclick="contratar('500 Mbps')">
+            <span>Contratar</span>
+        </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section class="benefits">
+
+    <div class="fiber-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+<div class="benefits-overlay"></div>
+
+<h2 class="section-title reveal">
+¿Por qué elegirnos?
+</h2>
+
+<p class="benefits-subtitle reveal">
+Ofrecemos tecnología de fibra óptica con estabilidad, velocidad y atención inmediata
+</p>
+
+<div class="benefits-grid">
+
+<div class="benefit-card reveal">
+<i class="fa-solid fa-bolt"></i>
+<h4>Fibra Simétrica</h4>
+<p>Subida y bajada a la misma velocidad real</p>
+<span>Velocidad estable garantizada</span>
+</div>
+
+<div class="benefit-card reveal">
+<i class="fa-solid fa-headset"></i>
+<h4>Soporte 24/7</h4>
+<p>Atención inmediata ante cualquier problema</p>
+<span>Atención rápida y directa</span>
+</div>
+
+<div class="benefit-card reveal">
+<i class="fa-solid fa-wifi"></i>
+<h4>Instalación Gratis</h4>
+<p>Sin costos ocultos ni cargos extras</p>
+<span>Instalación profesional</span>
+</div>
+
+<div class="benefit-card reveal">
+<i class="fa-solid fa-gamepad"></i>
+<h4>Baja Latencia</h4>
+<p>Ideal para gaming y videollamadas</p>
+<span>Ping optimizado</span>
+</div>
+
+<div class="benefit-card reveal">
+<i class="fa-solid fa-shield"></i>
+<h4>Conexión Estable</h4>
+<p>Internet sin interrupciones</p>
+<span>Alta disponibilidad</span>
+</div>
+
+<div class="benefit-card reveal">
+<i class="fa-solid fa-rocket"></i>
+<h4>Alta Velocidad</h4>
+<p>Navega sin límites</p>
+<span>Velocidad garantizada</span>
+</div>
+
+</div>
+
+</section>
+
+<!-- CLIENTES + ESTADISTICAS -->
+<section class="clients-section">
+
+  <div class="clients-container">
+
+    <!-- PANEL 1 - CONTADOR -->
+    <div class="clients-panel panel-stats">
+
+      <h2 class="section-title">Nuestros resultados</h2>
+
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <h3 class="counter" data-target="5000">0</h3>
+          <p>Clientes activos</p>
+        </div>
+
+        <div class="stat-card">
+          <h3 class="counter" data-target="99">0</h3>
+          <p>% Disponibilidad</p>
+        </div>
+
+        <div class="stat-card">
+          <h3 class="counter" data-target="24">0</h3>
+          <p>Soporte horas</p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- PANEL 2 - TESTIMONIOS -->
+    <div class="clients-panel panel-testimonials">
+
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+
+      <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+          <p>"Internet estable todo el tiempo, recomendado."</p>
+          <span>⭐⭐⭐⭐⭐</span>
+          <h4>Cliente</h4>
+        </div>
+
+        <div class="testimonial-card">
+          <p>"Perfecto para gaming, cero lag."</p>
+          <span>⭐⭐⭐⭐⭐</span>
+          <h4>Usuario Gamer</h4>
+        </div>
+
+        <div class="testimonial-card">
+          <p>"Soporte rápido y excelente atención."</p>
+          <span>⭐⭐⭐⭐⭐</span>
+          <h4>Usuario</h4>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<section id="nosotros" class="process">
+
+    <div class="process-glow"></div>
+    <div class="process-lines"></div>
+
+  <h2 class="section-title reveal">¿Cómo funciona nuestro servicio?</h2>
+
+  <div class="process-container">
+
+    <div class="process-step reveal">
+      <div class="step-number">1</div>
+      <h4>Solicita información</h4>
+      <p>Escríbenos por WhatsApp y te asesoramos según tu zona.</p>
+    </div>
+
+    <div class="process-step reveal">
+      <div class="step-number">2</div>
+      <h4>Verificamos cobertura</h4>
+      <p>Confirmamos disponibilidad en tu sector rápidamente.</p>
+    </div>
+
+    <div class="process-step reveal">
+      <div class="step-number">3</div>
+      <h4>Instalamos el servicio</h4>
+      <p>Nuestro equipo técnico realiza la instalación en tu hogar.</p>
+    </div>
+
+    <div class="process-step reveal">
+      <div class="step-number">4</div>
+      <h4>Empiezas a navegar</h4>
+      <p>Disfruta conexión estable desde el primer día.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="faq-pro">
+
+  <h2 class="section-title reveal">Preguntas frecuentes</h2>
+
+  <div class="faq-grid">
+
+    <div class="faq-item reveal">
+        <button class="faq-question">
+        <span>¿Cómo pago mi factura?</span>
+        <i class="faq-icon"></i>
+        </button>
+      <div class="faq-answer">
+        <p>Puedes pagar vía transferencia, puntos autorizados o portal web.</p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question">
+        <span>¿Tiene costo la instalación?</span>
+        <i>+</i>
+      </button>
+      <div class="faq-answer">
+        <p>No, actualmente es gratuita en promociones activas.</p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question">
+        <span>¿Cuánto tarda la instalación?</span>
+        <i>+</i>
+      </button>
+      <div class="faq-answer">
+        <p>Generalmente entre 24 a 48 horas dependiendo de tu zona.</p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question">
+        <span>¿El internet es ilimitado?</span>
+        <i>+</i>
+      </button>
+      <div class="faq-answer">
+        <p>Sí, todos nuestros planes son ilimitados sin restricciones.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<section class="contact" id="contact">
+
+<div class="contact-container">
+
+<!-- TEXTO -->
+<div class="contact-info reveal">
+
+<h2>¿Listo para conectarte?</h2>
+
+<p>
+Déjanos tus datos y te contactamos de inmediato para ayudarte
+a elegir el mejor plan para ti.
+</p>
+
+<div class="contact-points">
+
+<div>
+<i class="fa-solid fa-bolt"></i>
+Respuesta rápida
+</div>
+
+<div>
+<i class="fa-solid fa-headset"></i>
+Atención personalizada
+</div>
+
+<div>
+<i class="fa-solid fa-wifi"></i>
+Verificación de cobertura
+</div>
+
+</div>
+
+
+<!-- REDES -->
+<div class="contact-social">
+
+<h4>Contáctanos también</h4>
+
+<div class="social-contact">
+
+<a class="whatsapp-link" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a class="facebook-link" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a class="instagram-link" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a class="correo-link" target="_blank">
+<i class="fa-solid fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- FORMULARIO -->
+<form class="contact-form reveal" onsubmit="enviarWhatsApp(event)">
+
+<div class="input-group">
+<input type="text" id="nombre" required>
+<label>Nombre completo</label>
+</div>
+
+<div class="input-group">
+<input type="text" id="telefono" required>
+<label>Teléfono</label>
+</div>
+
+<div class="input-group">
+<input type="text" id="sector" required>
+<label>Sector o dirección</label>
+</div>
+
+<button type="submit" class="btn-contact">
+Enviar solicitud
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- LOGO -->
+<div class="footer-col">
+
+<h3 class="footer-logo">FIBRA+</h3>
+
+<p>
+Internet de fibra óptica rápido,
+estable y confiable para tu hogar o negocio.
+</p>
+
+<div class="footer-social">
+
+<a class="whatsapp-link" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a class="correo-link" target="_blank">
+<i class="fas fa-envelope"></i>
+</a>
+
+<a class="instagram-link" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a class="facebook-link" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+
+</div>
+
+</div>
+
+
+<!-- ENLACES -->
+<div class="footer-col">
+
+<h4>Enlaces</h4>
+
+<a href="#planes">Planes</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#contact">Contacto</a>
+
+</div>
+
+
+<!-- SOPORTE -->
+<div class="footer-col">
+
+<h4>Soporte</h4>
+
+<a href="centroayuda.html">Centro de ayuda</a>
+<a href="terminos.html">Términos y condiciones</a>
+
+</div>
+
+
+<!-- CONTACTO -->
+<div class="footer-col">
+
+<h4>Contacto</h4>
+
+<div class="footer-contact">
+
+<div>
+<i class="fas fa-phone"></i>
+<span class="telefono-text"></span>
+</div>
+
+<div>
+<i class="fas fa-envelope"></i>
+<span class="correo-text"></span>
+</div>
+
+<a  
+href="#"
+class="btn-footer whatsapp-link"
+>
+<i class="fab fa-whatsapp"></i>
+Escribir por WhatsApp
+</a>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+© 2026 FIBRA+ - Todos los derechos reservados
+</div>
+
+</footer>
+
+<div class="whatsapp-container">
+
+<div class="whatsapp-tooltip">
+¿Necesitas ayuda? Escríbenos
+</div>
+
+<a class="whatsapp whatsapp-link" target="_blank">
+<i class="fa-solid fa-headset"></i>
+</a>
+
+</div>
+
+<script src="global.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
