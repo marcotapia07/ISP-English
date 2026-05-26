@@ -1,4 +1,22 @@
-// HEADER SCROLL
+/* =====================================================
+ISP TEMPLATE - MAIN SCRIPT
+
+This file controls:
+- Animations
+- Responsive menu
+- WhatsApp
+- Counters
+- FAQ
+- Form
+
+IMPORTANT:
+Do not modify this file unless you have JavaScript knowledge
+===================================================== */
+
+/* =============================
+HEADER SCROLL
+Changes menu style on scroll
+============================= */
 window.addEventListener("scroll", () => {
   document.querySelector(".header")
     .classList.toggle("scrolled", window.scrollY > 50);
@@ -11,38 +29,37 @@ toggle.addEventListener("click", () => {
 menu.classList.toggle("active");
 });
 
-// WHATSAPP
-// =============================
-// VERIFICAR COBERTURA
-// =============================
-function verificarCobertura() {
+/* =============================
+WHATSAPP
+Check Coverage
+============================= */
+function checkCoverage() {
 
-const dir = document.getElementById("direccion").value;
+const address = document.getElementById("direccion").value;
 
-const mensaje = `Hola, quiero verificar cobertura en la siguiente dirección:
-${dir}`;
+const message = `Hello, I would like to check coverage for the following address:
+${address}`;
 
-const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(mensaje)}`;
-
-window.open(url, "_blank");
-
-}
-
-// =============================
-// CONTRATAR PLAN
-// =============================
-function contratar(plan) {
-
-const mensaje = `Hola, me interesa contratar el plan ${plan}. 
-¿Podrían verificar cobertura en mi zona?`;
-
-const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(mensaje)}`;
+const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
 
 window.open(url, "_blank");
 
 }
 
-// REVEAL
+/* =============================
+Subscribe to Plan
+============================= */
+function subscribe(plan) {
+
+const message = `Hello, I am interested in subscribing to the ${plan} plan.
+Could you please check coverage in my area?`;
+
+const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
+
+window.open(url, "_blank");
+
+}
+
 function reveal() {
   document.querySelectorAll(".reveal").forEach(el => {
     const top = el.getBoundingClientRect().top;
@@ -51,9 +68,9 @@ function reveal() {
     }
   });
 }
+
 window.addEventListener("scroll", reveal);
 
-// ANIMACION HERO SPEED
 const heroSpeed = document.querySelector(".hero-speed");
 
 if (heroSpeed) {
@@ -71,7 +88,9 @@ if (heroSpeed) {
   }, 20);
 }
 
-// CONTADOR GENERAL
+/* =============================
+GENERAL COUNTER
+============================= */
 const counters = document.querySelectorAll(".counter");
 
 const animateCounter = (counter) => {
@@ -95,7 +114,7 @@ const animateCounter = (counter) => {
   update();
 };
 
-/* ACTIVAR SOLO CUANDO APARECE */
+/* ACTIVATE ONLY WHEN VISIBLE */
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -108,7 +127,7 @@ const observer = new IntersectionObserver(entries => {
 
 counters.forEach(counter => observer.observe(counter));
 
-// CONTADOR MEGAS (300 Mbps)
+// MEGABITS COUNTER (300 Mbps)
 const mega = document.querySelector(".mega-counter");
 
 if (mega) {
@@ -138,12 +157,14 @@ if (mega) {
 
 counter.classList.add("done");
 
-// FAQ
+/* =============================
+FREQUENTLY ASKED QUESTIONS
+============================= */
 document.querySelectorAll(".faq-question").forEach(btn => {
   btn.addEventListener("click", () => {
     const item = btn.parentElement;
 
-    // cerrar otros (efecto pro)
+    // close others (professional effect)
     document.querySelectorAll(".faq-item").forEach(i => {
       if (i !== item) i.classList.remove("active");
     });
@@ -152,7 +173,7 @@ document.querySelectorAll(".faq-question").forEach(btn => {
   });
 });
 
-// ANIMACION BENEFICIOS
+// BENEFITS ANIMATION
 const highlightCards = document.querySelectorAll(".highlight-card");
 
 window.addEventListener("scroll", () => {
@@ -164,29 +185,26 @@ window.addEventListener("scroll", () => {
   });
 });
 
-
-
-
-// =============================
-// FORMULARIO CONTACTO
-// =============================
-function enviarWhatsApp(e) {
+/* =============================
+FORM
+============================= */
+function sendWhatsApp(e) {
 
 e.preventDefault();
 
-const nombre = document.getElementById("nombre").value;
-const telefono = document.getElementById("telefono").value;
+const name = document.getElementById("nombre").value;
+const phone = document.getElementById("telefono").value;
 const sector = document.getElementById("sector").value;
 
-const mensaje = `Hola, quiero información de internet:
+const message = `Hello, I would like information about internet service:
 
-Nombre: ${nombre}
-Teléfono: ${telefono}
-Sector: ${sector}
+Name: ${name}
+Phone: ${phone}
+Area: ${sector}
 
-Quedo atento a más información.`;
+I look forward to more information.`;
 
-const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(mensaje)}`;
+const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
 
 window.open(url, "_blank");
 
@@ -203,4 +221,3 @@ header.classList.remove("scrolled");
 }
 
 });
-
